@@ -1,1 +1,1 @@
-Welcome to the Sistema-de-Vendas wiki!
+Bem-vindo(a) à documentação do **Sistema de Venda Simples**!
